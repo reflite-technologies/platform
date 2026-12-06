@@ -1,27 +1,27 @@
 const slides = [
     {
-    image: "IMAGES/multi-property-management.jpeg",
+    image: "IMAGES/multi-property-management.webp",
     subtitle: "CENTRALISED MULTI-PROPERTY MANAGEMENT SYSTEM",
     title: "One Platform. Multiple Hotels. Unlimited Possibilities.",
     description: "Manage multiple hotel properties from a centralized system while maintaining organized operations, property-level access and complete control.",
     button: "Get Started"
     },
     {
-    image: "IMAGES/hospitality.jpeg",
+    image: "IMAGES/hospitality.webp",
     subtitle: "THE FUTURE OF HOSPITALITY MANAGEMENT",
     title: "Smarter Hotel Management. Exceptional Guest Experience.",
     description: "Take control of your hotel operations with one powerful platform that streamlines your workflow and enhances guest satisfaction.",
     button: "Explore"
     },
     {
-    image: "IMAGES/reception.jpeg",
+    image: "IMAGES/reception.webp",
     subtitle: "INTELLIGENT RESERVATION MANAGEMENT",
     title: "Every Reservation. Every Room. One seamless experience.",
     description: "simplify bookings, monitor room availability, manage guest check-ins and checkouts and keep every reservation organized in real time",
     button: "Manage Reservations"
     },
     {
-    image: "IMAGES/analytics.jpeg",
+    image: "IMAGES/analytics.webp",
     subtitle: "INSIGHTS THAT DRIVES GROWTH",
     title: "Turn Hotel Data Into Smarter Decisions.",
     description: "Get a clear picture of your hotel's performance with intelligent reports, revenue insights, occupancy tracking and real-time operational analytics",
